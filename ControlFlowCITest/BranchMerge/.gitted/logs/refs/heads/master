@@ -1,0 +1,14 @@
+0000000000000000000000000000000000000000 f51b946d7b979b84180e89f6c42b2895678858e6 VaRA Tester <vara-test@example.com> 1785760052 +0200	commit (initial): Initial commit
+f51b946d7b979b84180e89f6c42b2895678858e6 f45a18866b108843e8d42221e0693d8ef2448232 VaRA Tester <vara-test@example.com> 1785760053 +0200	commit: Add main function
+f45a18866b108843e8d42221e0693d8ef2448232 f3d2236093c34eca21d51e1c2e3b7d1719d89156 VaRA Tester <vara-test@example.com> 1785760054 +0200	commit: Initialize result
+f3d2236093c34eca21d51e1c2e3b7d1719d89156 f2f824fc46951c4e4c52c2ce57a52ec2da238e80 VaRA Tester <vara-test@example.com> 1785760054 +0200	commit: Add then branch
+f2f824fc46951c4e4c52c2ce57a52ec2da238e80 3edcfd01dc6d5161480abe7459942c8cac7c85cd VaRA Tester <vara-test@example.com> 1262372400 +0100	commit: Initial commit
+3edcfd01dc6d5161480abe7459942c8cac7c85cd 33092f4afa94ea37d5bec573f741c9bba45f26fa VaRA Tester <vara-test@example.com> 1293908400 +0100	commit: Add main function
+33092f4afa94ea37d5bec573f741c9bba45f26fa 32a5b2b7723ee377635e644bc30f048e97ba168d VaRA Tester <vara-test@example.com> 1325444400 +0100	commit: Initialize result
+32a5b2b7723ee377635e644bc30f048e97ba168d ad71987d279867598276fbcb9df8fa1068191bd6 VaRA Tester <vara-test@example.com> 1357066800 +0100	commit: Add then branch
+ad71987d279867598276fbcb9df8fa1068191bd6 21830f83fc7ad5577331f43eb80d20ee5c21ba27 VaRA Tester <vara-test@example.com> 1262372400 +0100	commit: Initial commit
+21830f83fc7ad5577331f43eb80d20ee5c21ba27 4ac2b19ca696f47fc17e99a4150c1e9ebafc77ba VaRA Tester <vara-test@example.com> 1293908400 +0100	commit: Add main function
+4ac2b19ca696f47fc17e99a4150c1e9ebafc77ba 595a0a9e96a7bb7aa1d16b4f2f1e0c193055b473 VaRA Tester <vara-test@example.com> 1325444400 +0100	commit: Initialize result
+595a0a9e96a7bb7aa1d16b4f2f1e0c193055b473 41adf6327faa5f009049c9f11e29d8028bb90e6a VaRA Tester <vara-test@example.com> 1357066800 +0100	commit: Add then branch
+41adf6327faa5f009049c9f11e29d8028bb90e6a 9aa657f532d201cb1d7bbd7bf2ba2ecb4d664bbc VaRA Tester <vara-test@example.com> 1388602800 +0100	commit: Add else branch
+9aa657f532d201cb1d7bbd7bf2ba2ecb4d664bbc 903ca9d174b9d2baa93880a691b0672b05104de5 VaRA Tester <vara-test@example.com> 1420138800 +0100	commit: Return merged result
