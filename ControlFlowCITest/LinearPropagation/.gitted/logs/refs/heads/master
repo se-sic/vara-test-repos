@@ -1,5 +1,5 @@
-0000000000000000000000000000000000000000 92fda4d0cc22e087d7e3c05b1603742161a0adfb VaRA Tester <vara-test@example.com> 1262372400 +0100	commit (initial): Initial commit
-92fda4d0cc22e087d7e3c05b1603742161a0adfb eb7a9a3c52efb69440db6e0fa8aa5d8c3c280823 VaRA Tester <vara-test@example.com> 1293908400 +0100	commit: Add empty main function
-eb7a9a3c52efb69440db6e0fa8aa5d8c3c280823 3f485b1b26b7805db69ce259038f8353033a9ef2 VaRA Tester <vara-test@example.com> 1325444400 +0100	commit: Add first assignment
-3f485b1b26b7805db69ce259038f8353033a9ef2 5bc8595ffa7f1a92e63192ec339e1ccd4e96a622 VaRA Tester <vara-test@example.com> 1357066800 +0100	commit: Add second assignment
-5bc8595ffa7f1a92e63192ec339e1ccd4e96a622 c2ff99bd3fb22ab8a3e5bd89349cf89fbc2f25ed VaRA Tester <vara-test@example.com> 1388602800 +0100	commit: Add return statement
+0000000000000000000000000000000000000000 db87521e2177fa58928d78e8e0018c5aba529c71 VaRA Tester <vara-test@example.com> 1788880126 +0200	commit (initial): Initial commit
+db87521e2177fa58928d78e8e0018c5aba529c71 b9f31788051e0515653ac95bfdf48d3e0f421ceb VaRA Tester <vara-test@example.com> 1788880127 +0200	commit: Add empty main function
+b9f31788051e0515653ac95bfdf48d3e0f421ceb 5793f2c2a46bfc26224b7efc06d5bc63074313b5 VaRA Tester <vara-test@example.com> 1788880128 +0200	commit: Add first assignment
+5793f2c2a46bfc26224b7efc06d5bc63074313b5 eeaf141380e77b9ee63126555590ce3498248dae VaRA Tester <vara-test@example.com> 1788880128 +0200	commit: Add second assignment
+eeaf141380e77b9ee63126555590ce3498248dae 855a2fdfa00fb6899195925708e35bfc30d6e816 VaRA Tester <vara-test@example.com> 1788880129 +0200	commit: Add return statement

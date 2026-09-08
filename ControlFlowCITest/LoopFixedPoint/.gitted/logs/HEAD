@@ -1,7 +1,8 @@
-0000000000000000000000000000000000000000 92fda4d0cc22e087d7e3c05b1603742161a0adfb VaRA Tester <vara-test@example.com> 1262372400 +0100	commit (initial): Initial commit
-92fda4d0cc22e087d7e3c05b1603742161a0adfb a602684fd99e620141bf56d73636022ef80dcd97 VaRA Tester <vara-test@example.com> 1293908400 +0100	commit: Add main function
-a602684fd99e620141bf56d73636022ef80dcd97 3bfefafdf1405f1992ad60ad915544d96fb0a44a VaRA Tester <vara-test@example.com> 1325444400 +0100	commit: Initialize counter
-3bfefafdf1405f1992ad60ad915544d96fb0a44a ad7b7ee7d422622f7c664c6ca77cfa4f55b0b3d3 VaRA Tester <vara-test@example.com> 1357066800 +0100	commit: Initialize sum
-ad7b7ee7d422622f7c664c6ca77cfa4f55b0b3d3 3e7b276c6b32de7008f32827a0a7828c9b7e3dfd VaRA Tester <vara-test@example.com> 1388602800 +0100	commit: Add loop and accumulator update
-3e7b276c6b32de7008f32827a0a7828c9b7e3dfd 29b0534c9e6f77272911bd7f70b33397f0bf8662 VaRA Tester <vara-test@example.com> 1420138800 +0100	commit: Add loop back-edge update
-29b0534c9e6f77272911bd7f70b33397f0bf8662 6417068a1307b1f2ba262887f6ac680da2eb8d50 VaRA Tester <vara-test@example.com> 1451674800 +0100	commit: Return accumulated sum
+0000000000000000000000000000000000000000 dcabfa0ed65c2ef127fe8830d8efdbeb7f497cad VaRA Tester <vara-test@example.com> 1788880119 +0200	commit (initial): Initial commit
+dcabfa0ed65c2ef127fe8830d8efdbeb7f497cad 84a3a77b62033744ec29a1d7390b43df9479a959 VaRA Tester <vara-test@example.com> 1788880120 +0200	commit: Add empty main function
+84a3a77b62033744ec29a1d7390b43df9479a959 41519402d043180bba9a6618c07b5e1fb65ab113 VaRA Tester <vara-test@example.com> 1788880121 +0200	commit: Initialize counter
+41519402d043180bba9a6618c07b5e1fb65ab113 68274f0bf230c386c8124cd371bdf68dfc03581b VaRA Tester <vara-test@example.com> 1788880122 +0200	commit: Initialize sum
+68274f0bf230c386c8124cd371bdf68dfc03581b ba08fffd3da63f72f7b50cdb8b752bc52071c0e2 VaRA Tester <vara-test@example.com> 1788880122 +0200	commit: Add while loop
+ba08fffd3da63f72f7b50cdb8b752bc52071c0e2 de214d2d89401bf02cd2547cad371ddf821fb789 VaRA Tester <vara-test@example.com> 1788880123 +0200	commit: Accumulate counter
+de214d2d89401bf02cd2547cad371ddf821fb789 393ee2a0f44c29407e39b6da76f3b4dff4fad8d7 VaRA Tester <vara-test@example.com> 1788880124 +0200	commit: Decrement counter
+393ee2a0f44c29407e39b6da76f3b4dff4fad8d7 0753fc1a45aebc2f758a4366728ae669934e0c35 VaRA Tester <vara-test@example.com> 1788880124 +0200	commit: Return sum
